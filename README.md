@@ -104,7 +104,7 @@ services:
     restart: unless-stopped
 
   tailscale:
-    image: tailscale/tailscale:v1.102.5
+    image: tailscale/tailscale:v1.104.7
     network_mode: "service:gluetun"
     depends_on:
       gluetun:
